@@ -1,0 +1,76 @@
+/* Estilos para el componente Anuncio */
+
+.anuncio {
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 350px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.anuncio h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.precio-anuncio {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin: 16px 0;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+}
+
+.tipo-anuncio {
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 16px 0;
+}
+
+/* Clase para anuncio regular */
+.regular {
+  background-color: #48bb78;
+}
+
+/* Clase para anuncio premium */
+.premium {
+  background-color: #f6ad55;
+  animation: brillo 1.5s ease-in-out infinite;
+}
+
+@keyframes brillo {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.anuncio button {
+  background-color: white;
+  color: #667eea;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 8px;
+  transition: all 0.3s;
+}
+
+.anuncio button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.anuncio button:active {
+  transform: scale(0.98);
+}
